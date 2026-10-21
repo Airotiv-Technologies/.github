@@ -22,7 +22,7 @@ To facilitate specialized development, Airotiv Technologies operates through sev
 
 * **Airotiv Labs**: Our primary engineering hub focused on building robust backend infrastructure and distributed systems.
 * **Airotiv Research**: Dedicated to deep-dive investigations into AI, machine learning models, and cryptographic security.
-* **Airotiv Play**: An experimental sandbox for creative technology, simulation environments, and rapid prototyping.
+* **Airotiv Creative**: An experimental sandbox for creative technology, simulation environments, and rapid prototyping.
 
 ---
 
