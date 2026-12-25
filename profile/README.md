@@ -52,7 +52,13 @@ To facilitate specialized development, Airotiv Technologies operates through sev
 
 ### 📁 Projects
 
-> 🚧 **Work in Progress**
+#### [Arksync](https://github.com/Airotiv-Technologies/arksync)
+Desktop app that keeps save files on a retro handheld's SD card (R36S / ArkOS) in sync with a self-hosted [RomM](https://github.com/rommapp/romm) library — no manual file copying, with conflict detection when a game was played on both sides.
+
+* **Stack**: Go, [Fyne](https://fyne.io/) (GUI), [Bubble Tea](https://github.com/charmbracelet/bubbletea) (CLI/TUI)
+* **Platforms**: Linux, Windows, macOS — prebuilt binaries via GoReleaser
+* **Interfaces**: CLI (`arksync sync`, `--dry-run`) and a graphical mode (`arksync gui`)
+* **License**: MIT
 
 This organization serves as a space for:
 * Experimental prototypes
